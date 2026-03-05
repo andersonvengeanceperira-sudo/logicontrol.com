@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Logicontrol</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+margin:0;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+}
+
+button{
+background:#22c55e;
+border:none;
+padding:12px 20px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.planos{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+}
+
+.plano{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:200px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Logicontrol</h1>
+<p>Sistema Inteligente de Logística</p>
+</header>
+
+<section class="hero">
+<h2>Controle sua logística em um único sistema</h2>
+<p>Entregas, estoque, motoristas e rotas.</p>
+
+<button>Testar grátis</button>
+</section>
+
+<section class="planos">
+
+<div class="plano">
+<h3>Start</h3>
+<p>R$39/mês</p>
+<p>2 usuários</p>
+</div>
+
+<div class="plano">
+<h3>Pro</h3>
+<p>R$79/mês</p>
+<p>10 usuários</p>
+</div>
+
+<div class="plano">
+<h3>Enterprise</h3>
+<p>R$149/mês</p>
+<p>Usuários ilimitados</p>
+</div>
+
+</section>
+
+</body>
+</html>
